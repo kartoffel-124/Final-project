@@ -4,7 +4,7 @@ Data Literacy Foundations, Final Project, Task 2
 
 | Item | Value |
 |---|---|
-| Team | [TO FILL: team number] |
+| Team | [김건우, 김현호, 노현재, 장준호] |
 | Members | Kim Hyeonho (20260832), Kim Geonwoo (20260055), [TO FILL: other members] |
 | Repository | https://github.com/hyeonho0316/Final-Project |
 | Status | Draft v0.1 |
